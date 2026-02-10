@@ -1,0 +1,160 @@
+{
+  "book_id": "beat_generation_urban_realism_local_universal",
+  "title": "The Anchor's Echo",
+  "tagline": "In a city of ghosts, one man's simple errand becomes a universal search for a soul.",
+  "target_words": 70000,
+  "actual_words": 68665,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Haunting Weight of Local History",
+    "The Search for Authenticity in a Corrupt World",
+    "The Rhythms of the City as a Character",
+    "Personal Redemption Through Civic Unraveling"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "City Spit and Siren Calls",
+      "words": 2850
+    },
+    {
+      "ch": 2,
+      "title": "The Carburetor",
+      "words": 2900
+    },
+    {
+      "ch": 3,
+      "title": "The Weight of the Toolbox",
+      "words": 2800
+    },
+    {
+      "ch": 4,
+      "title": "A Girl with a Paperback",
+      "words": 2750
+    },
+    {
+      "ch": 5,
+      "title": "What the River Coughed Up",
+      "words": 2950
+    },
+    {
+      "ch": 6,
+      "title": "The Ear Hears Everything",
+      "words": 2850
+    },
+    {
+      "ch": 7,
+      "title": "Ghosts in the Rail Yards",
+      "words": 3000
+    },
+    {
+      "ch": 8,
+      "title": "The Civic-Minded Friend",
+      "words": 2750
+    },
+    {
+      "ch": 9,
+      "title": "A Cracked Red Vinyl Truth",
+      "words": 2900
+    },
+    {
+      "ch": 10,
+      "title": "The Weeping Saxophone",
+      "words": 2800
+    },
+    {
+      "ch": 11,
+      "title": "The Mechanics of Fear",
+      "words": 2950
+    },
+    {
+      "ch": 12,
+      "title": "East End Elegy",
+      "words": 2850
+    },
+    {
+      "ch": 13,
+      "title": "The Pin-Up from Two Years Ago",
+      "words": 2750
+    },
+    {
+      "ch": 14,
+      "title": "Under the Budweiser Lamp",
+      "words": 3000
+    },
+    {
+      "ch": 15,
+      "title": "The Dockside Howl",
+      "words": 2900
+    },
+    {
+      "ch": 16,
+      "title": "A Simple Retrieval",
+      "words": 2800
+    },
+    {
+      "ch": 17,
+      "title": "The St. Christopher's Bargain",
+      "words": 2950
+    },
+    {
+      "ch": 18,
+      "title": "The Flop's Silent Dark",
+      "words": 2850
+    },
+    {
+      "ch": 19,
+      "title": "Trouble with a Capital T",
+      "words": 2750
+    },
+    {
+      "ch": 20,
+      "title": "The Greasy Sheet Revelation",
+      "words": 3000
+    },
+    {
+      "ch": 21,
+      "title": "Be a Ghost",
+      "words": 2900
+    },
+    {
+      "ch": 22,
+      "title": "The Universal in the Gutter",
+      "words": 2800
+    },
+    {
+      "ch": 23,
+      "title": "The Beat of Concrete",
+      "words": 2950
+    },
+    {
+      "ch": 24,
+      "title": "The Anchor Holds",
+      "words": 2850
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a chapter from the perspective of Mags, the bartender, detailing a secret she has kept about Sal or Finn for years.",
+      "Create a 'found document' (police report, love letter, newspaper clipping) that reveals a hidden truth about the city's 'civic-minded friend.'",
+      "Compose a series of haiku or beat-style poems from Finn's notebook, capturing moments of beauty and despair in the East End.",
+      "Write a scene where the girl with the paperback confronts Finn, revealing she is not who she appears to be and is connected to the toolbox."
+    ],
+    "technical": [
+      "Build an interactive map of the novel's city, tagging locations (The Anchor, Rouse Auto, the flop) with audio clips of ambient noise (rain, saxophone, train yards) and excerpts from the text.",
+      "Create a 'Beat Generator' that uses thematic vocabulary from the novel (rain, neon, rust, whiskey, echo) and a rhythmic structure to produce new, thematically consistent prose or poetry in the novel's style."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Hubert Selby Jr.",
+      "John Fante",
+      "Patricia Highsmith",
+      "Jack Kerouac"
+    ]
+  },
+  "cover_prompt": "A solitary man in a worn trench coat walks a rain-slicked midnight street, his figure small against the towering, shadowed architecture of a forgotten city district, his reflection fractured in the wet pavement as spectral, translucent figures of past residents linger in doorways and windows, their forms woven from the same mist that clings to the cobblestones and rusted fire escapes. The scene captures a profound moment of urban isolation and hidden history, set in a dense, atmospheric cityscape of brick, neon signs bleeding color into the fog, and narrow alleyways that seem to breathe, executed in the evocative, textured style of Edward Hopper meets the gritty, soulful realism of Michael Connelly's cityscapes. The composition is a dramatic, low-angle book cover framing, centering the lone figure on his journey as the converging lines of the street and buildings pull the viewer into the depth of the scene, emphasizing his search within the vast, uncaring metropolis. Moody, cinematic chiaroscuro lighting defines the forms, with pools of cold neon light from a distant bar sign contrasting deep, inky shadows, using a palette of desaturated blues, murky greens, and bruised purples punctuated by the warm, lonely glow of a single streetlamp and the man's cigarette. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
